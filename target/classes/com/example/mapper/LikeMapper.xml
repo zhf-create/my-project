@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.mapper.LikeMapper">
+    <insert id="insert" parameterType="com.example.pojo.Like">
+        INSERT INTO `like` (article_id, user_id, create_time)
+        VALUES (#{articleId}, #{userId}, #{createTime})
+    </insert>
+    
+    <delete id="delete">
+        DELETE FROM `like`
+        WHERE article_id = #{articleId} AND user_id = #{userId}
+    </delete>
+    
+    <select id="selectByArticleIdAndUserId" resultType="com.example.pojo.Like">
+        SELECT id, article_id as articleId, user_id as userId, create_time as createTime
+        FROM `like`
+        WHERE article_id = #{articleId} AND user_id = #{userId}
+    </select>
+    
+    <select id="countByArticleId" parameterType="java.lang.Integer" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM `like`
+        WHERE article_id = #{articleId}
+    </select>
+</mapper>

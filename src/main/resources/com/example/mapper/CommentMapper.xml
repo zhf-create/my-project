@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.mapper.CommentMapper">
+    <insert id="insert" parameterType="com.example.pojo.Comment">
+        INSERT INTO comment (content, article_id, user_id, parent_id, create_time, update_time)
+        VALUES (#{content}, #{articleId}, #{userId}, #{parentId}, #{createTime}, #{updateTime})
+    </insert>
+    
+    <select id="selectByArticleId" parameterType="java.lang.Integer" resultType="com.example.pojo.Comment">
+        SELECT id, content, article_id as articleId, user_id as userId, parent_id as parentId, create_time as createTime, update_time as updateTime
+        FROM comment
+        WHERE article_id = #{articleId}
+        ORDER BY create_time DESC
+    </select>
+    
+    <select id="selectByUserId" parameterType="java.lang.Integer" resultType="com.example.pojo.Comment">
+        SELECT id, content, article_id as articleId, user_id as userId, parent_id as parentId, create_time as createTime, update_time as updateTime
+        FROM comment
+        WHERE user_id = #{userId}
+        ORDER BY create_time DESC
+    </select>
+    
+    <delete id="delete" parameterType="java.lang.Integer">
+        DELETE FROM comment
+        WHERE id = #{id}
+    </delete>
+</mapper>

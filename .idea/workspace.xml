@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c5c3dbe5-a03d-485a-9479-9936b59e3014" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/java/Big_event" value="3APsSIhlxCrf7BHZOc8hQBaECXc" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="$PROJECT_DIR$/../../javaweb/apache-maven-3.9.0/apache-maven-3.9.0" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3APsSIhlxCrf7BHZOc8hQBaECXc" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.Application.executor": "Run",
+    "WebServerToolWindowFactoryState": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/java/massage",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors",
+    "spring.configuration.checksum": "f3489c678ba607173dc6366163dc2327",
+    "ts.external.directory.path": "D:\\java\\Big_event\\big-event-front\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\java\Big_event\src\main\resources\com\example\mapper" />
+      <recent name="D:\java\Big_event\src\main\java\com\example\pojo" />
+      <recent name="D:\java\Big_event\src\main\java\com\example\util" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Application">
+    <configuration name="Md5Util" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.util.Md5Util" />
+      <module name="Big_event" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="Big_event" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.Application" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Big_eventApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="Big_event" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.Big_eventApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.Application" />
+        <item itemvalue="Spring Boot.Big_eventApplication" />
+        <item itemvalue="Application.Md5Util" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c5c3dbe5-a03d-485a-9479-9936b59e3014" name="Changes" comment="" />
+      <created>1772505538046</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772505538046</updated>
+      <workItem from="1772505539364" duration="8869000" />
+      <workItem from="1772520120138" duration="8475000" />
+      <workItem from="1772538549974" duration="2012000" />
+      <workItem from="1772590336760" duration="14448000" />
+      <workItem from="1772626830377" duration="2478000" />
+      <workItem from="1772675863157" duration="8057000" />
+      <workItem from="1772694483611" duration="7472000" />
+      <workItem from="1772762617739" duration="5524000" />
+      <workItem from="1772779617058" duration="10254000" />
+      <workItem from="1772795667471" duration="5855000" />
+      <workItem from="1772848462885" duration="1554000" />
+      <workItem from="1772850321377" duration="2325000" />
+      <workItem from="1772867576507" duration="8305000" />
+      <workItem from="1772882549458" duration="276000" />
+      <workItem from="1772951332997" duration="1484000" />
+      <workItem from="1772965745889" duration="678000" />
+      <workItem from="1773123057236" duration="203000" />
+      <workItem from="1773128538660" duration="114000" />
+      <workItem from="1773131697942" duration="97000" />
+      <workItem from="1773132652919" duration="143000" />
+      <workItem from="1773132831509" duration="585000" />
+      <workItem from="1773133925526" duration="5157000" />
+      <workItem from="1773139787194" duration="617000" />
+      <workItem from="1773216309825" duration="19000" />
+      <workItem from="1775373488504" duration="1481000" />
+      <workItem from="1775375998790" duration="752000" />
+      <workItem from="1776675019621" duration="7000" />
+      <workItem from="1776675108915" duration="387000" />
+      <workItem from="1778201924851" duration="3271000" />
+      <workItem from="1778206452983" duration="4876000" />
+      <workItem from="1778285122770" duration="2491000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
